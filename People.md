@@ -1,0 +1,7 @@
+# People
+
+### GET
+
+### POST
+
+### PUT
