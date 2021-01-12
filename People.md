@@ -27,7 +27,8 @@ Expects a request with a **body** of:
 ```
 {
      pantry: pantry_email,
-     name: Kevin Zhou,
+     firstName: Kevin,
+     lastName: Zhou,
      numAdults: 2,
      numChildren: 3,
      zipcode: 16046,
